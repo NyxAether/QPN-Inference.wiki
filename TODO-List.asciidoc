@@ -1,0 +1,5 @@
+#TODO List#
+
+* Document the code
+* Enhance the QPN to propagating multiple simultaneous observations
+* Make an userfriendly interface provinding the creation of a QPN
