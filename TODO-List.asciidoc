@@ -3,3 +3,4 @@
 * Document the code
 * Enhance the QPN to propagating multiple simultaneous observations
 * Make an userfriendly interface provinding the creation of a QPN
+* Add capability to _save_ a entire QPN, maybe using an XML format like ProbModelXML for instance
