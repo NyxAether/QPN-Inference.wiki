@@ -3,6 +3,7 @@
 Note that there is no priority order on this list. Some of this are quite important and other are just fantasies.
 
 * Document the code.
+* The product synergy implementation needs a review. It's possible that is doesn't do the right thing when it's exists uninstanciated parents. (For more details, see Intercausal Reasoning with Uninstantiated Ancestor Nodes, Marek J. Druzdzel)
 * Enhance the QPN to propagating multiple simultaneous observations.
 * Make an user-friendly interface providing the creation of a QPN.
 * Add capability to _save_ a entire QPN, maybe using an XML format like ProbModelXML for instance
